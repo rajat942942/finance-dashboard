@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a focused dashboard or accessibility improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: User need or accessibility goal
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change and how it can be tested
+    validations:
+      required: true
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Data and disclaimer
+      options:
+        - label: Proposal preserves fictional-only data and the not-financial-advice notice.
+          required: true

@@ -1,0 +1,8 @@
+{
+  "as_of": "2026-01-15",
+  "holdings": [
+    {"symbol": "NOVA", "name": "Nova Fictional Systems", "units": 12, "price": 84.5, "daily_change_pct": 1.2},
+    {"symbol": "ORCH", "name": "Orchid Sample Group", "units": 8, "price": 117.25, "daily_change_pct": -0.6},
+    {"symbol": "LUMA", "name": "Lumen Imaginary Labs", "units": 20, "price": 31.4, "daily_change_pct": 0.3}
+  ]
+}
